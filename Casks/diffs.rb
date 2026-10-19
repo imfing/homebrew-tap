@@ -1,24 +1,24 @@
 cask "diffs" do
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      sha256 "818a735fec76fd66cabd6158fca8da08036d5be1d5688692fed06b6559e5f86d"
+      sha256 "fd6007f2f1f6cf3fd86eb286b06fc5e064b1282855a70c3841a531a4a0b26cc8"
       url "https://github.com/imfing/diffs-cli/releases/download/v#{version}/diffs-aarch64-apple-darwin.tar.gz"
     end
     on_intel do
-      sha256 "57b3a1e58c2d9a2b129214b93e9a9995128f9b97411b410e229b27d5f0990614"
+      sha256 "8dc5396f5d4e9007b7a47a2480c5953b115da2331ac3a379b06e333a5a1cfc52"
       url "https://github.com/imfing/diffs-cli/releases/download/v#{version}/diffs-x86_64-apple-darwin.tar.gz"
     end
   end
 
   on_linux do
     on_arm do
-      sha256 "a5a84c0f8d4fe5577e9eb6306b6cfd0456e01dd007bd65f6653b3124dd9393da"
+      sha256 "510a25bb9e29a8b04aecd7ed7ec6777262e582e9235c7ed490d08e920f550110"
       url "https://github.com/imfing/diffs-cli/releases/download/v#{version}/diffs-aarch64-unknown-linux-gnu.tar.gz"
     end
     on_intel do
-      sha256 "115beb0aa42114290a061b95424126602a4608c5d11eda297a0b4311e1b6a7db"
+      sha256 "46f2f93f2bd98727128ed6df62052f667e5ddd70e82e57723fa8c6dbbf8597bb"
       url "https://github.com/imfing/diffs-cli/releases/download/v#{version}/diffs-x86_64-unknown-linux-gnu.tar.gz"
     end
   end
